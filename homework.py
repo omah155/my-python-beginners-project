@@ -9,7 +9,7 @@ print(movies[:1])
 # print(movies[-1])
 
 movies.pop(2)
-
+print(movies)
 
 print(len(movies))
 

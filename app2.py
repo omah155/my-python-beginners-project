@@ -132,7 +132,9 @@ def  sqaureroot(level1):
     return level1**2
 
 
-firstName = sqaureroot(64)
+firstName = sqaureroot(num)
+
+num = 64
 
 print(firstName)
 
